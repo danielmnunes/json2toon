@@ -1,8 +1,8 @@
 # Converter JSON em TOON
 
-## Compilar com Go 1.23
+## Compilar com Go 1.27.4
 
-Use Go 1.23. No diretório do `go.mod`, gere o binário.
+Use Go 1.27.4. No diretório do `go.mod`, gere o binário.
 
 	go build -o json2toon .
 
